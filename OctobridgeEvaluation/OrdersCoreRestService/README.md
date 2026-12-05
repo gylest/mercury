@@ -70,8 +70,8 @@ Customers supports `api/v2` and the GET operations return upper case data.
 
 ### Prerequisites
 
-- .NET 10 SDK  
-- SQL Server 2022 or later  
+- .NET 11 SDK  
+- SQL Server 2022 or later
 - Visual Studio 2026 or later  
 
 ---
