@@ -18,7 +18,7 @@ A Visual C# .NET Windows application for managing data via a RESTful service.
 ### Prerequisites
 
 - Visual Studio 2026  
-- .NET 10 SDK  
+- .NET 11 SDK  
 - The REST service `OctobridgeCoreRestService` running in IIS Express or IIS  
 
 ### Configuration
