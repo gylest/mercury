@@ -2,7 +2,7 @@
 
   <PropertyGroup>
     <!-- Core -->
-    <TargetFramework>net10.0</TargetFramework>
+    <TargetFramework>net11.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
 
@@ -12,7 +12,7 @@
     <!-- Identity -->
     <PackageId>OctobridgeEF</PackageId>
     <Title>Octobridge Database EF</Title>
-    <Version>1.5.0</Version>
+    <Version>1.7.0</Version>
 
     <!-- People/Org -->
     <Authors>Tony Gyles</Authors>
@@ -35,8 +35,8 @@
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
 
     <!-- Assembly/file versions  -->
-    <AssemblyVersion>1.4.0.0</AssemblyVersion>
-    <FileVersion>1.4.0.0</FileVersion>
+    <AssemblyVersion>1.7.0.0</AssemblyVersion>
+    <FileVersion>1.7.0.0</FileVersion>
   </PropertyGroup>
 
   <!-- Ensure README is included in the .nupkg -->
@@ -52,8 +52,8 @@
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="10.0.13" />
-    <PackageReference Include="System.Security.Cryptography.Pkcs" Version="10.0.13" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="11.0.0" />
+    <PackageReference Include="System.Security.Cryptography.Pkcs" Version="11.0.0" />
   </ItemGroup>
 
 </Project>
