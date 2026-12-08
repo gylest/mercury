@@ -29,7 +29,6 @@
     <PackageReference Include="Serilog.Sinks.File" Version="8.0.0" />
     <PackageReference Include="Swashbuckle.AspNetCore" Version="11.0.1" />
     <!-- Removed explicit Microsoft.OpenApi reference to avoid source-generator API mismatch; rely on Microsoft.AspNetCore.OpenApi's compatible version -->
-    <PackageReference Include="System.Security.Cryptography.Pkcs" Version="11.0.0" />
   </ItemGroup>
 
   <ItemGroup>
